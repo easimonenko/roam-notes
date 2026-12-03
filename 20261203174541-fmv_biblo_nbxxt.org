@@ -1,0 +1,66 @@
+:PROPERTIES:
+:ID:       05f651f2-ad90-46c4-92d4-d7a224ebe014
+:END:
+#+TITLE: FMV-Biblo NBxxT
+#+AUTHOR: Evgeny Simonenko
+#+LANGUAGE: Russian
+#+LICENSE: CC BY-SA 4.0
+#+DATE: 2026-12-03
+#+FILETAGS: :fujitsu:fmv-biblo:
+
+*FMV-Biblo NBxxT* -- серия домашних ноутбуков линейки [[id:fb5cfdea-19ea-4467-a4c7-7587daaf67c2][NB]] марки [[id:b3ad9890-6f4f-45f3-9719-8767dc462ab3][FMV-Biblo]] компании [[id:6d3573f6-82f2-40ec-9d81-4212810cb937][Fujitsu]] для внутреннего рынка Японии. Серия выпускалась с сентября 2006 г. и пришла на смену серии [[id:d5c35c4b-5c4e-48df-9252-ffbdf704093c][NBxxS]]. В январе 2007 г. была заменена на серию [[id:56a9a5a5-2e7c-495a-b907-38905b817e43][NBxxU]]. Модели NB50T и NB70T являются развитием моделей предыдущей серии, а модели NB55T/T, NB55T/TS и NB75T/T имеют новый дизайн и оснащение.
+
+* Общая спецификация
+
+- Процессор: Intel [[id:b9b708f2-008c-4cfb-839f-868b34cb0909][Celeron M]] или [[id:a890bb98-3b3d-4e1c-a362-ce36f241ea18][Core Solo]] с ядром [[id:902f9a72-debc-4854-bf14-fdb0ca8c9b67][Yonah]]
+- Память:
+  - тип памяти: DDR2-533 PC2-4200
+  - один слот расширения для [[id:700f6cb8-8388-4b20-a53e-06a3f2ac01ba][SO-DIMM]]
+- Видеокарта: [[id:b72bea55-0946-40f8-bbe8-09d38dd2e666][встроенная]]
+- Дисплей: 15" TFT XGA (1024x768)
+- Проигрыватель компакт-дисков: DVD-RAM, DVD-RW, CD-RW
+- Сетевые устройства:
+  - Ethernet 1000BASE-T/100BASE-TX/10BASE-T
+  - WiFi a/b/g
+  - Модем V.92 56K
+- Внешние интерфесы: 5 x USB, FireWire S400, VGA
+- Слоты расширения:
+  - PCMCIA 1 x Type-I или Type-II
+  - ExpressCard x 1
+- Дисковод FDD
+- Card Reader: SD
+- Разрешение внешнего дисплея: UXGA (1600x1200)
+- Операционная система: Windows XP Home Edition SP2
+
+** Модели NB50T и NB70T
+
+- Чипсет: ATI [[id:b2ee5ecc-ab98-4eb0-842a-4d10c3c136d9][Radeon Xpress 200M]]
+- HDD: Ultra ATA/100
+- Размеры: 329 x 283 x 40-40.4 мм
+- Вес: 3.6-3.9 кг
+
+** Модели NB55T/T, NB55T/TS и NB75T/T
+
+- Чипсет: Intel 940GML
+- HDD: Serial ATA/150
+- Размеры: 345 x 283.5 x 44.7 мм
+- Вес: 3.3 кг
+
+* Модели
+
+| Название | P/N        | Процессор:            |       Объём |    Объём |        Дата |  Дата начала |
+| модели   |            | модель, частота (МГц) | памяти (Мб) | HDD (Гб) | презентации | производства |
+|----------+------------+-----------------------+-------------+----------+-------------+--------------|
+| NB50T    | FMVNB50T   | Celeron M 430, 1733   |         512 |      100 |  2006-08-29 |   2006-09-02 |
+| NB70T    | FMVNB70T   | Core Duo T2300, 1667  |        1024 |      100 |  2006-08-29 |   2006-09-02 |
+| NB55T/T  | FMVNB55TT  | Celeron M 430, 1733   |         512 |      100 |  2006-08-29 |   2006-09-02 |
+| NB55T/TS | FMVNB55TTS | Celeron M 430, 1733   |         512 |      100 |  2006-08-29 |   2006-09-02 |
+| NB75T/T  | FMVNB75TT  | Core Duo T2300, 1667  |        1024 |      160 |  2006-08-29 |   2006-09-02 |
+
+* Resources
+
+- [[https://www.inversenet.co.jp/pclist/product/FUJITSU-note/FMVNB50T.html][FMV-BIBLO NB NB50T FMVNB50T // INVERSENET]]
+- [[https://www.inversenet.co.jp/pclist/product/FUJITSU-note/FMVNB70T.html][FMV-BIBLO NB NB70T FMVNB70T // INVERSENET]]
+- [[https://www.inversenet.co.jp/pclist/product/FUJITSU-note/FMVNB55TT.html][FMV-BIBLO NB NB55T/T FMVNB55TT // INVERSENET]]
+- [[https://www.inversenet.co.jp/pclist/product/FUJITSU-note/FMVNB55TTS.html][FMV-BIBLO NB NB55T/TS FMVNB55TTS // INVERSENET]]
+- [[https://www.inversenet.co.jp/pclist/product/FUJITSU-note/FMVNB75TT.html][FMV-BIBLO NB NB75T/T FMVNB75TT // INVERSENET]]
