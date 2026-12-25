@@ -1,0 +1,43 @@
+:PROPERTIES:
+:ID:       c9d8bb27-690b-4db0-91ba-2d08788c4d51
+:END:
+#+TITLE: FMV-LifeBook H8220
+#+AUTHOR: Evgeny Simonenko
+#+LANGUAGE: Russian
+#+LICENSE: CC BY-SA 4.0
+#+DATE: 2026-12-23
+#+FILETAGS: :fujitsu:fmv-lifebook:celsius:
+
+*FMV-LifeBook H8220* -- второе поколение моделей [[id:7b82dbec-e75c-41dc-ab47-185def5e980e][ноутбуков]] в линейке H марки [[id:b173be87-25da-4469-8cda-7d0fe6b4e364][FMV-LifeBook]] компании [[id:6d3573f6-82f2-40ec-9d81-4212810cb937][Fujitsu]] для внутреннего рынка Японии. Модель выпускалась с мая 2006 г. и пришла на смену модели [[id:1309cd7e-19f9-420f-b961-14cacdddbe26][H8210]]. В ноябре 2006 г. была заменена на модель [[id:c26928a8-c574-4cef-b614-7a3ed24969b5][H8230]]. Модель была родственна модели [[id:18e824b4-6a6a-4d1f-b94b-2ab34e16e534][E8x30]], вышедшей на полгода позже.
+
+* Общая спецификация
+
+- Процессор: Intel [[id:b801f19a-fe50-4216-bcae-b4beb468254e][Core Duo]] с ядром [[id:902f9a72-debc-4854-bf14-fdb0ca8c9b67][Yonah]]
+- Чипсет: Intel 945PM
+- Память:
+  - тип: PC2-5300
+  - максимальный объём: 4096 Мб
+- Видеокарта: ATI Mobility FireGL V5200
+- Дисплей: 15.4" WUXGA 1920x1200
+- HDD: Serial ATA/150
+- CD-проигрыватель: CD-ROM
+- Сеть:
+  - Ethernet 1000BASE-T/100BASE-TX/10BASE-T
+  - Модем 56K V.92
+- Внешний интерфейс: [[id:9678b4c3-012a-497d-b353-afd57d7f7780][USB]] 2.0 x 4, [[id:8ae452fc-0da3-4599-8f8f-5d6c57a5f931][VGA]], COM, LPT, [[id:649ca2ab-2c5b-4960-8cd7-436152c7f077][PS/2]], IrDA
+- Слоты расширения: PCMCIA 1 x Type I/II и [[id:7e852c3b-1fc1-451d-a592-8614f922b8e0][ExpressCard]]
+- Card Reader: SD
+- Операционная система: XP Prof. SP2
+- Размеры: 360 x 259 x 28.2 мм
+- Вес: 2.7 кг
+
+* Модели
+
+| Название  | P/N       | Процессор:            | Объём    | Объём    | Диаг. | Операционная     | Дата        | Дата начала  |
+|           |           | модель, частота (МГц) | RAM (Мб) | HDD (Гб) | дисп. | система          | презентации | производства |
+|-----------+-----------+-----------------------+----------+----------+-------+------------------+-------------+--------------|
+| FMV-H8220 | FMVNH3MD3 | Core Duo T2500, 2000  | 512      | 60       | 15.4  | Windows XP Prof. | 2006-04-13  | 2006-05      |
+
+* Resources
+
+- [[https://www.inversenet.co.jp/pclist/product/FUJITSU-note/FMVNH3MD3.html][FMV-LIFEBOOK H FMV-H8220 FMVNH3MD3 // INVERSENET]]
